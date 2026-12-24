@@ -1,0 +1,1010 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>涇海春潮_春季海潮观潮攻略_江海潮汐文化</title>
+<meta name="description" content="涇海春潮是江海交汇处的春季潮汐景观与观潮文化品牌，提供潮汐时刻、观潮攻略、安全提示与文创体验，适合春季出行与摄影爱好者。">
+<meta name="keywords" content="涇海春潮,春季观潮,潮汐时刻,观潮攻略,江海潮文化">
+<meta name="author" content="涇海春潮">
+<meta property="og:title" content="涇海春潮_春季海潮观潮攻略_江海潮汐文化">
+<meta property="og:description" content="涇海春潮品牌官网，提供春季潮汐时刻、观潮点位、安全须知与文化解读。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0d5c63;
+  --brand-2:#1a8f8a;
+  --brand-3:#7fd6cf;
+  --accent:#e8a33d;
+  --ink:#12232b;
+  --ink-2:#3c5560;
+  --ink-3:#6b8590;
+  --bg:#f4f9f9;
+  --bg-2:#e6f2f1;
+  --card:#ffffff;
+  --line:#d3e4e3;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(13,92,99,.10);
+  --shadow-lg:0 18px 50px rgba(13,92,99,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.65vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+h1,h2,h3,h4{line-height:1.3;letter-spacing:.01em}
+h1{font-size:clamp(1.9rem,4.6vw,3.1rem);margin:0 0 .6em}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem);margin:0 0 .5em}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);margin:0 0 .4em}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.15em}
+.container{width:min(1160px,100%);margin-inline:auto;padding-inline:clamp(16px,4vw,32px)}
+
+/* focus */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;padding-block:12px;
+}
+.logo{font-size:1.32rem;font-weight:800;letter-spacing:.12em;color:var(--brand);display:flex;align-items:center;gap:10px}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;letter-spacing:0;
+  box-shadow:var(--shadow);
+}
+.nav-toggle{
+  display:none;background:var(--bg-2);border:1px solid var(--line);
+  border-radius:10px;padding:8px 12px;font-size:.95rem;color:var(--ink);
+  cursor:pointer;font-family:inherit;
+}
+.site-nav ul{display:flex;gap:clamp(10px,2vw,26px);list-style:none;margin:0;padding:0}
+.site-nav a{
+  font-size:.95rem;font-weight:600;color:var(--ink-2);padding:6px 2px;
+  border-bottom:2px solid transparent;transition:.25s;
+}
+.site-nav a:hover,.site-nav a.active{color:var(--brand);border-bottom-color:var(--brand-2)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0d5c63 0%,#14807f 45%,#2fa6a0 100%);
+  color:#eafbf9;
+  padding-block:clamp(48px,9vw,104px);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -1px 0;height:90px;
+  background:
+    radial-gradient(120% 90% at 20% 0%,rgba(255,255,255,.22),transparent 60%),
+    radial-gradient(90% 80% at 85% 10%,rgba(127,214,207,.35),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:2}
+.hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.16)}
+.hero .lead{font-size:1.06rem;color:#d7f2ef;max-width:46ch}
+.hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px}
+.badge{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:6px 14px;border-radius:999px;font-size:.85rem;color:#f0fffd;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-family:inherit;
+  border-radius:999px;padding:12px 26px;font-size:.98rem;font-weight:700;
+  border:2px solid transparent;transition:transform .2s,box-shadow .2s,background .25s,color .25s;
+}
+.btn-primary{background:var(--accent);color:#2a1a02;box-shadow:0 12px 26px rgba(232,163,61,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(232,163,61,.45);color:#2a1a02}
+.btn-ghost{background:transparent;color:#eafbf9;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.35);transform:rotate(-1.2deg);
+  transition:transform .5s ease;
+}
+.hero-figure:hover{transform:rotate(0) scale(1.015)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* ---------- Section base ---------- */
+section{padding-block:clamp(44px,7vw,84px)}
+.section-head{max-width:70ch;margin-bottom:clamp(24px,4vw,44px)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;font-weight:700;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:10px;
+}
+.section-head p{color:var(--ink-2)}
+.alt{background:linear-gradient(180deg,#ffffff,var(--bg))}
+.tint{background:var(--bg-2)}
+
+/* ---------- Cards ---------- */
+.grid{display:grid;gap:clamp(16px,2.4vw,26px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-3)}
+.card h3{color:var(--brand)}
+.card p{color:var(--ink-2);margin-bottom:0;font-size:.95rem}
+.card .num{
+  font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.16em;
+}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--bg-2),#d6ecea);color:var(--brand);margin-bottom:14px;font-size:1.15rem;
+}
+
+/* ---------- Article / long copy ---------- */
+.prose{max-width:76ch}
+.prose p{color:var(--ink-2)}
+.prose h3{margin-top:1.6em;color:var(--brand)}
+.pull{
+  border-left:4px solid var(--accent);background:#fffdf6;padding:18px 22px;
+  border-radius:0 12px 12px 0;color:var(--ink-2);font-size:.98rem;box-shadow:var(--shadow);
+}
+
+/* ---------- Tide table ---------- */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;font-size:.93rem;min-width:560px}
+thead th{
+  background:linear-gradient(180deg,var(--brand),#0a4d53);color:#eafbf9;
+  text-align:left;padding:14px 16px;font-weight:700;letter-spacing:.04em;
+}
+tbody td{padding:13px 16px;border-top:1px solid var(--line);color:var(--ink-2)}
+tbody tr:nth-child(even){background:#f7fbfb}
+tbody tr:hover{background:var(--bg-2)}
+td .tag{display:inline-block;padding:2px 10px;border-radius:999px;font-size:.78rem;font-weight:700}
+.tag-high{background:#e8a33d22;color:#a96b0d}
+.tag-mid{background:#1a8f8a20;color:#0d5c63}
+.tag-low{background:#3c556018;color:#3c5560}
+
+/* ---------- Filter bar ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:24px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:8px 18px;border-radius:999px;font-size:.9rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:.25s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(13,92,99,.25)}
+.search-box{
+  display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:6px 8px 6px 18px;flex:1 1 240px;max-width:340px;
+}
+.search-box input{
+  border:0;outline:none;flex:1;font-size:.93rem;font-family:inherit;color:var(--ink);
+  background:transparent;padding:6px 0;min-width:0;
+}
+.search-box button{
+  border:0;background:var(--brand-2);color:#fff;border-radius:999px;
+  padding:7px 16px;font-size:.86rem;cursor:pointer;font-family:inherit;font-weight:700;
+}
+.search-box button:hover{background:var(--brand)}
+.filter-note{font-size:.86rem;color:var(--ink-3);margin-top:-10px}
+
+/* ---------- Spot cards ---------- */
+.spot-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.spot-card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.spot-card:hover img{transform:scale(1.06)}
+.spot-body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.spot-meta{display:flex;flex-wrap:wrap;gap:8px;font-size:.8rem;color:var(--ink-3)}
+.spot-meta span{background:var(--bg-2);padding:2px 10px;border-radius:999px}
+.spot-actions{display:flex;gap:10px;margin-top:auto;padding-top:14px}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;
+  font-size:.84rem;font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:.2s;display:inline-flex;align-items:center;gap:6px;
+}
+.mini-btn:hover{border-color:var(--brand-3);color:var(--brand);background:var(--bg)}
+.mini-btn.liked{background:#e8a33d1f;border-color:var(--accent);color:#a96b0d}
+.mini-btn.saved{background:#1a8f8a1f;border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.copied{background:#0d5c631a;border-color:var(--brand);color:var(--brand)}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:12px;max-width:80ch}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:0;overflow:hidden;transition:border-color .25s,box-shadow .25s;
+}
+details[open]{border-color:var(--brand-3);box-shadow:var(--shadow)}
+details summary{
+  cursor:pointer;padding:16px 20px;font-weight:700;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;
+  font-size:.99rem;
+}
+details summary::-webkit-details-marker{display:none}
+details summary::after{
+  content:"＋";color:var(--brand-2);font-weight:700;font-size:1.1rem;transition:transform .3s;
+  flex:none;
+}
+details[open] summary::after{content:"－";transform:rotate(180deg)}
+details .faq-body{padding:0 20px 18px;color:var(--ink-2);font-size:.94rem}
+
+/* ---------- Stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 12px;box-shadow:var(--shadow)}
+.stat .value{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:800;color:var(--brand);letter-spacing:-.01em}
+.stat .label{font-size:.86rem;color:var(--ink-3);margin-top:4px}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#0d5c63,#1a8f8a 60%,#37b3ab);
+  color:#eafbf9;border-radius:24px;padding:clamp(28px,5vw,56px);
+  display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#cfecea;margin-bottom:0}
+.cta-actions{display:flex;flex-direction:column;gap:12px}
+.cta-actions .btn{justify-content:center}
+
+/* ---------- Footer ---------- */
+.site-footer{
+  background:#0b2e33;color:#a8c8cb;padding-block:clamp(36px,5vw,60px);margin-top:clamp(36px,6vw,72px);
+}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:28px}
+.site-footer h4{color:#e6f7f5;font-size:.96rem;margin:0 0 14px;letter-spacing:.06em}
+.site-footer ul{list-style:none;padding:0;display:grid;gap:8px;font-size:.9rem}
+.site-footer a{color:#a8c8cb}
+.site-footer a:hover{color:#7fd6cf}
+.footer-brand p{font-size:.9rem;color:#8fb3b6;max-width:36ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.83rem;color:#7d9ea1;
+}
+
+/* ---------- Toast & Back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#eafbf9;padding:12px 22px;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:.3s;z-index:200;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:48px;height:48px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  .hero-figure{transform:none;max-width:560px}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:6px}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .site-nav.open{max-height:420px}
+  .site-nav ul{flex-direction:column;gap:0;padding:8px clamp(16px,4vw,32px) 16px}
+  .site-nav li{border-bottom:1px solid var(--line)}
+  .site-nav li:last-child{border-bottom:0}
+  .site-nav a{display:block;padding:13px 2px;border-bottom:0}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .hero{padding-block:40px 64px}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+  .filter-bar{gap:8px}
+  .seatable{min-width:520px}
+}
+@media (max-width:480px){
+  .logo{font-size:1.1rem;letter-spacing:.08em}
+  .logo .mark{width:30px;height:30px}
+  .stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="涇海春潮 首页">
+      <span class="mark" aria-hidden="true">潮</span>涇海春潮
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">品牌概览</a></li>
+        <li><a href="#tide">潮汐时刻</a></li>
+        <li><a href="#spots">观潮点位</a></li>
+        <li><a href="#guide">观潮攻略</a></li>
+        <li><a href="#culture">潮汐文化</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow" style="color:#a9ebe4">SPRING TIDE · JINGHAI</span>
+        <h1 id="hero-title">涇海春潮，在江海交汇处读懂一场春天的潮水</h1>
+        <p class="lead">涇海春潮是围绕春季潮汐景观形成的观潮文化品牌：我们整理实时潮汐时刻、标注安全观潮点位、提供摄影与亲子出行建议，让每一次与海潮相遇都从容而有收获。</p>
+        <div class="hero-badges">
+          <span class="badge">春季大潮期</span>
+          <span class="badge">8 处观潮点位</span>
+          <span class="badge">潮汐时刻每日更新</span>
+          <span class="badge">亲子与摄影友好</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tide">查看今日潮汐时刻</a>
+          <a class="btn btn-ghost" href="#spots">浏览观潮点位</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=70"
+             alt="春季涨潮时海面浪线层层推进，远处可见海堤与观潮人群" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview" class="alt" aria-labelledby="overview-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌概览</span>
+        <h2 id="overview-title">涇海春潮是什么</h2>
+        <p>涇海春潮不是一处单一的景点，而是一整套围绕“春季涨潮”建立起来的观察、体验与科普体系。我们把潮汐规律、岸线地形、人文历史与出行服务放在同一张地图上，帮助每一位到访者在正确的时刻、站在正确的位置，看见潮水最有力的那一面。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◈</div>
+          <h3>潮汐数据先行</h3>
+          <p>春分前后，潮差明显增大。涇海春潮依据潮汐调和常数推算每日涨落时刻，同步标注大潮日、小潮日与转流时间，让行程规划有依据可循。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◉</div>
+          <h3>安全观潮为底</h3>
+          <p>潮水推进速度远超步行速度，观潮必须守住安全红线。我们在地图中标出警戒线、退水通道与最近医疗点，并提示护栏、湿滑滩涂与逆流暗沟。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">✦</div>
+          <h3>在地文化同行</h3>
+          <p>渔民口中的“春汛”，老堤上斑驳的水位刻痕，都是涇海春潮讲述的内容。潮汐不只是自然现象，也是一方水土的时间刻度。</p>
+        </article>
+      </div>
+
+      <div class="stats" style="margin-top:clamp(22px,3vw,36px)">
+        <div class="stat"><div class="value">4.8m</div><div class="label">春季大潮平均潮差</div></div>
+        <div class="stat"><div class="value">12.4h</div><div class="label">半日潮平均周期</div></div>
+        <div class="stat"><div class="value">8</div><div class="label">开放观潮点位</div></div>
+        <div class="stat"><div class="value">120+</div><div class="label">年度潮汐观测日</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tide" aria-labelledby="tide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">潮汐时刻</span>
+        <h2 id="tide-title">2026 年 12 月 · 涇海春潮潮汐参考表</h2>
+        <p>下表为春季潮汐节律的参考示例，用于说明观潮时段的选择方法。实际出行请以当地海事与水利部门发布的当日潮汐表为准，并结合风向、气压与降雨情况综合判断。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">涇海春潮潮汐时刻参考表</caption>
+          <thead>
+            <tr>
+              <th scope="col">日期</th>
+              <th scope="col">第一次涨潮</th>
+              <th scope="col">第一次退潮</th>
+              <th scope="col">第二次涨潮</th>
+              <th scope="col">潮型</th>
+              <th scope="col">推荐度</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>12 月 3 日</td><td>05:42</td><td>11:58</td><td>18:20</td><td>半日潮</td><td><span class="tag tag-high">大潮</span></td></tr>
+            <tr><td>12 月 4 日</td><td>06:26</td><td>12:41</td><td>19:03</td><td>半日潮</td><td><span class="tag tag-high">大潮</span></td></tr>
+            <tr><td>12 月 5 日</td><td>07:11</td><td>13:27</td><td>19:49</td><td>半日潮</td><td><span class="tag tag-mid">中潮</span></td></tr>
+            <tr><td>12 月 6 日</td><td>07:58</td><td>14:14</td><td>20:37</td><td>半日潮</td><td><span class="tag tag-mid">中潮</span></td></tr>
+            <tr><td>12 月 7 日</td><td>08:47</td><td>15:05</td><td>21:29</td><td>半日潮</td><td><span class="tag tag-low">小潮</span></td></tr>
+            <tr><td>12 月 8 日</td><td>09:40</td><td>16:00</td><td>22:26</td><td>半日潮</td><td><span class="tag tag-low">小潮</span></td></tr>
+            <tr><td>12 月 9 日</td><td>10:38</td><td>17:01</td><td>23:30</td><td>半日潮</td><td><span class="tag tag-mid">中潮</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="prose" style="margin-top:clamp(24px,4vw,40px)">
+        <div class="pull">
+          观潮最容易被忽略的一点是“提前量”。涨潮并非匀速推进，靠近滩涂与河口的位置，水深在十几分钟内就可能发生变化。建议在大潮日提前 40 分钟抵达点位，先熟悉退路，再等潮来。
+        </div>
+        <h3>如何读一张潮汐表</h3>
+        <p>潮汐表上的时间点对应的是潮水转向的瞬间，而不是“最好看”的瞬间。真正的观潮窗口通常落在涨潮后 30 到 90 分钟之间：此时水位抬升，浪线密集，反光与浪花层次最为丰富。对于摄影者而言，退潮末段的湿滩反光也值得等待，天空与水面容易形成对称构图。</p>
+        <p>需要特别提醒的是，同一天内的两次涨潮强度并不总是相等，这在半日潮区域称为潮高不等。若当天上午的潮位偏高，下午那一涨往往偏弱，安排行程时应把最强的一次放在首选。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="spots" class="tint" aria-labelledby="spots-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观潮点位</span>
+        <h2 id="spots-title">八处涇海春潮观潮点位</h2>
+        <p>按体验类型筛选，或直接输入点位名称、特征关键词进行搜索。每个点位都标注了适合人群、视野特点与安全提示，便于快速决定当天去向。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label for="spotSearch" style="position:absolute;left:-9999px">搜索观潮点位</label>
+          <input id="spotSearch" type="search" placeholder="搜索点位名称或特征，如：摄影、亲子…" autocomplete="off">
+          <button type="button" id="spotClear">清空</button>
+        </div>
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="photo" type="button">摄影友好</button>
+        <button class="chip" data-filter="family" type="button">亲子友好</button>
+        <button class="chip" data-filter="quiet" type="button">安静小众</button>
+        <button class="chip" data-filter="night" type="button">夜间观潮</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示 8 个点位</p>
+
+      <div class="grid grid-3" id="spotGrid" style="margin-top:20px">
+
+        <article class="card spot-card" data-tags="photo,night" data-name="灯塔长堤观潮台">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="灯塔长堤观潮台外的春潮浪线与远处航标灯" loading="lazy" width="700" height="437">
+          <div class="spot-body">
+            <h3>灯塔长堤观潮台</h3>
+            <p>沿堤延伸约 600 米，尽头设有高出堤面一米的观潮平台，视野开阔，适合拍摄潮头推进的连续画面。</p>
+            <div class="spot-meta"><span>摄影</span><span>夜间可看</span><span>硬质步道</span></div>
+            <div class="spot-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为灯塔长堤观潮台点赞">♡ <span class="like-count">128</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card spot-card" data-tags="family,photo" data-name="春潮亲子滩涂栈道">
+          <img src="https://images.unsplash.com/photo-1505142468610-359e7d316be0?auto=format&fit=crop&w=700&q=70" alt="春潮亲子滩涂栈道上家长与孩子观察潮水上涨" loading="lazy" width="700" height="437">
+          <div class="spot-body">
+            <h3>春潮亲子滩涂栈道</h3>
+            <p>木质栈道全程有护栏，坡度平缓，潮水到达栈道桩位时会形成明显的层次，是带孩子认识潮汐的合适起点。</p>
+            <div class="spot-meta"><span>亲子</span><span>护栏齐全</span><span>步行 1.2 公里</span></div>
+            <div class="spot-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为春潮亲子滩涂栈道点赞">♡ <span class="like-count">214</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card spot-card" data-tags="quiet,photo" data-name="老闸口望潮石阶">
+          <img src="https://images.unsplash.com/photo-1439405326854-014607f694d7?auto=format&fit=crop&w=700&q=70" alt="老闸口望潮石阶旁潮水拍打石岸激起白色浪花" loading="lazy" width="700" height="437">
+          <div class="spot-body">
+            <h3>老闸口望潮石阶</h3>
+            <p>老闸口两侧为石砌岸壁，浪水入闸时有明显的回旋与回落。此处人流较少，适合想安静看潮、听浪的人。</p>
+            <div class="spot-meta"><span>小众</span><span>石阶湿滑</span><span>声音层次丰富</span></div>
+            <div class="spot-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为老闸口望潮石阶点赞">♡ <span class="like-count">96</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card spot-card" data-tags="photo" data-name="潮位碑观景平台">
+          <img src="https://images.unsplash.com/photo-1468421870903-4df1664ac249?auto=format&fit=crop&w=700&q=70" alt="潮位碑观景平台上立着水位刻度碑，背景是开阔海面" loading="lazy" width="700" height="437">
+          <div class="spot-body">
+            <h3>潮位碑观景平台</h3>
+            <p>平台中央立有一座水位刻度碑，刻痕记录了历年大潮水位。对照碑面刻度看潮，是理解潮高变化最直观的方式。</p>
+            <div class="spot-meta"><span>科普</span><span>视野开阔</span><span>可俯瞰</span></div>
+            <div class="spot-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为潮位碑观景平台点赞">♡ <span class="like-count">175</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card spot-card" data-tags="family,quiet" data-name="芦荡潮沟栈桥">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=70" alt="芦荡潮沟栈桥两侧芦苇摇曳，潮水沿沟道缓慢抬升" loading="lazy" width="700" height="437">
+          <div class="spot-body">
+            <h3>芦荡潮沟栈桥</h3>
+            <p>潮沟是海水进入湿地的天然通道。涨潮时水流沿沟道推进，芦苇随浪摆动，节奏比外海更柔和，适合慢走与自然观察。</p>
+            <div class="spot-meta"><span>湿地</span><span>亲子</span><span>鸟类观</span></div>
+            <div class="spot-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为芦荡潮沟栈桥点赞">♡ <span class="like-count">142</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card spot-card" data-tags="night,quiet" data-name="海堤夜潮观星台">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="海堤夜潮观星台在夜色中面向潮水，上方可见清晰星空" loading="lazy" width="700" height="437">
+          <div class="spot-body">
+            <h3>海堤夜潮观星台</h3>
+            <p>春季夜间风向稳定时，海面反光与星空可以同框。观星台设有低位照明，不干扰视线，也是夜潮摄影的热门位置。</p>
+            <div class="spot-meta"><span>夜潮</span><span>星空</span><span>低照度</span></div>
+            <div class="spot-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为海堤夜潮观星台点赞">♡ <span class="like-count">203</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card spot-card" data-tags="photo,family" data-name="潮头角浪涌观测点">
+          <img src="https://images.unsplash.com/photo-1471922694854-ff1b63b20054?auto=format&fit=crop&w=700&q=70" alt="潮头角浪涌观测点海浪撞击礁石形成高大浪花" loading="lazy" width="700" height="437">
+          <div class="spot-body">
+            <h3>潮头角浪涌观测点</h3>
+            <p>角部地形使浪涌集中，大潮日可见浪花抬升。观看位置设于高处平台，距离浪区留有安全距离，请勿越线靠近礁石。</p>
+            <div class="spot-meta"><span>浪花</span><span>大潮推荐</span><span>保持距离</span></div>
+            <div class="spot-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为潮头角浪涌观测点点赞">♡ <span class="like-count">189</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card spot-card" data-tags="quiet" data-name="渔港旧栈道">
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=700&q=70" alt="渔港旧栈道边停靠的小船与逐渐上涨的港内潮水" loading="lazy" width="700" height="437">
+          <div class="spot-body">
+            <h3>渔港旧栈道</h3>
+            <p>渔港内浪小水深，潮水上涨时船只随水面缓慢抬升。这里能看见潮汐与日常生计的连接，是理解“春汛”一词的现场。</p>
+            <div class="spot-meta"><span>渔港</span><span>人文</span><span>平稳水面</span></div>
+            <div class="spot-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为渔港旧栈道点赞">♡ <span class="like-count">87</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="filter-note" id="emptyNote" style="display:none">没有匹配的点位，试试其他关键词，例如“摄影”或“亲子”。</p>
+    </div>
+  </section>
+
+  <section id="guide" class="alt" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观潮攻略</span>
+        <h2 id="guide-title">出发前、现场中、离开时的完整清单</h2>
+        <p>观潮是一次对时间与地点的精确选择。下面这份清单覆盖行前准备、现场判断与返程安排，照着做能大幅减少等待与风险。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>行前：把潮汐表当作时间轴</h3>
+          <p>先确认当天两次涨潮的具体时刻，再倒推出发时间。大潮日提前 60 至 90 分钟出发，中小潮日提前 40 分钟即可。同时查看风力与潮位预警，若发布大风或风暴潮提示，应改期前往。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>装备：轻便、防滑、防水</h3>
+          <p>堤岸与礁石在潮湿后摩擦系数骤降，建议穿深纹防滑鞋并携带一件轻薄雨衣。摄影者需准备镜头布与防水袋，海风中的盐雾会在镜片上形成薄层，影响画面通透度。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>现场：先看退路，再看潮</h3>
+          <p>抵达后不要立刻靠近水线，先确认最近的台阶、坡道与出口方向。观潮时保持与浪区的距离，不追逐潮头拍摄，不翻越护栏，不站在礁石突出部。</p>
+        </article>
+        <article class="card">
+          <div class="num">04</div>
+          <h3>时刻：抓住浪线最密的三十分钟</h3>
+          <p>涨潮后 30 到 90 分钟是画面最丰富的阶段：浪线密集、水痕上移、光斑闪烁。若使用长焦拍摄，注意把前景堤岸纳入画面，潮水的尺度感会更明确。</p>
+        </article>
+        <article class="card">
+          <div class="num">05</div>
+          <h3>同行：儿童与长者需专人照看</h3>
+          <p>带孩子观潮时，请始终牵手或使用可握持的牵引带，并远离潮沟与斜坡。长者建议选择有护栏的硬质步道点位，避免长时间在湿滑石阶上停留。</p>
+        </article>
+        <article class="card">
+          <div class="num">06</div>
+          <h3>返程：避开人潮，留意涨水后的路况</h3>
+          <p>退场时仍可能有第二波涌水，切勿沿滩涂抄近路。若车辆停在堤下低洼处，务必在涨潮前移至高处停车场，离开前再次确认路面是否被水浸。</p>
+        </article>
+      </div>
+
+      <div class="prose" style="margin-top:clamp(26px,4vw,44px)">
+        <h3>为什么春天更适合观潮</h3>
+        <p>春季气温回升、风向相对稳定，海面能见度通常较好；同时潮差在部分时段明显增大，浪线更清晰。对初次观潮的人来说，春天还有一个优势：日间时长适中，更容易把涨潮时段安排在光线柔和的上午或傍晚。傍晚的低角度光线能勾勒出浪脊的轮廓，水面的反光也会让画面更有层次。</p>
+        <p>需要注意，春季天气变化快，冷空气过境前后风向转换明显，浪向也会随之改变。出发前留意风力等级，如果预报持续大风，即使潮位符合条件，浪区也可能扩大，应选择有高台且离水较远的点位，或改日再来。</p>
+        <h3>新手最容易犯的三个错误</h3>
+        <ul>
+          <li><strong>只按潮汐表出发，不看现场退路。</strong>潮汐表给的是时间，不是安全保证，现场的地形判断永远优先。</li>
+          <li><strong>把“退潮”理解为水会马上离开。</strong>退潮初期水面仍高，滩涂刚露出的部分极软，容易出现陷脚。</li>
+          <li><strong>为了近一点而跨过护栏。</strong>护栏之外往往是潮沟或消浪区，浪涌集中，安全隐患最大。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="culture" class="tint" aria-labelledby="culture-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">潮汐文化</span>
+        <h2 id="culture-title">潮水留下的时间：涇海春潮的人文底色</h2>
+        <p>在江海交汇的地方，潮汐从来不只是自然现象。它决定了渔船什么时候出港，决定了农田什么时候引水，也在老堤的刻痕里留下了一代代人的经验。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">⧉</div>
+          <h3>春汛与生计</h3>
+          <p>本地渔民称春季第一波强潮为“春汛”。春汛前后水温回升，鱼群随潮进入近岸，渔港的作息便跟着潮水走。清晨出港、午后归航，形成了独特的时间秩序。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◍</div>
+          <h3>刻痕与记忆</h3>
+          <p>老闸口的石壁上保留着历年大潮水位的刻痕，深浅不一。这些刻痕既是水文记录，也是集体记忆，许多长者在讲解潮汐时会指着其中几道讲述当年的情形。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">✧</div>
+          <h3>今日的潮地</h3>
+          <p>潮沟修复、栈道与观测平台的建设，让观潮从“看个热闹”走向“看得明白”。涇海春潮把科普标识、解说牌与互动课程结合起来，让潮汐知识更容易被孩子接受。</p>
+        </article>
+      </div>
+
+      <div class="prose" style="margin-top:clamp(26px,4vw,44px)">
+        <h3>潮汐与城市的呼吸</h3>
+        <p>如果把地图摊开，会发现许多街道的走向都与岸线平行，仿佛在呼应潮水的方向。历史上，人们沿着潮沟修建水闸、沿堤布置村舍，城市的边界被潮水反复改写。今天，涇海春潮所做的记录，某种意义上是把这种“呼吸”重新变得可见。</p>
+        <p>在春季的大潮日，站在堤上看水面缓慢抬升，常会有一种奇特的安静感：没有骤然的轰鸣，只有水线一点点向上推进，直到抵达刻度碑上的某个数字。这个瞬间，自然的时间与人的时间短暂重合，也成了许多人愿意反复回到这里的原因。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于涇海春潮的十个问答</h2>
+        <p>点击问题即可展开答案。若仍有疑问，可在页面底部找到联系方式与我们沟通。</p>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>涇海春潮最适合观潮的月份是哪几个月？</summary>
+          <div class="faq-body"><p>春季的 3 月至 5 月是观潮体验较好的时段，气温适中、能见度较高，潮差在多个日期明显增大。具体到某一天，建议以当日潮汐表的涨潮时刻为准。</p></div>
+        </details>
+        <details>
+          <summary>大潮日一定比小潮日更好看吗？</summary>
+          <div class="faq-body"><p>多数情况下是的，大潮日水位变化幅度大，浪线密集。但如果当日风力过大，浪区会扩大，反而影响观看与安全。因此需要把潮位与风力一起判断。</p></div>
+        </details>
+        <details>
+          <summary>带孩子观潮，哪个点位更合适？</summary>
+          <div class="faq-body"><p>优先选择有护栏、坡度平缓的硬质步道，例如春潮亲子滩涂栈道与芦荡潮沟栈桥。请全程牵好孩子，避免靠近潮沟与礁石边缘。</p></div>
+        </details>
+        <details>
+          <summary>夜间可以观潮吗？需要注意什么？</summary>
+          <div class="faq-body"><p>可以，海堤夜潮观星台设有低位照明，适合夜潮与星空拍摄。但夜间视线受限，务必使用照明设备、结伴同行，并严格停留在平台范围内。</p></div>
+        </details>
+        <details>
+          <summary>观潮时手机信号和导航正常吗？</summary>
+          <div class="faq-body"><p>主要点位通信覆盖良好。部分靠外侧的滩涂栈道信号较弱，建议提前缓存地图并告知同行者集合位置。</p></div>
+        </details>
+        <details>
+          <summary>拍摄潮水有什么参数建议？</summary>
+          <div class="faq-body"><p>白天可用较高快门凝固浪花，快门约 1/500 秒以上；若想拍出丝滑水面，可用三脚架配合 1 至 2 秒的慢门。注意使用防水措施，避免盐雾损坏器材。</p></div>
+        </details>
+        <details>
+          <summary>遇到涨潮过快怎么办？</summary>
+          <div class="faq-body"><p>不要试图横向绕行，应立即向最近的高处或硬质堤顶撤离，沿已知步道返回。潮水推进速度可能超过步行速度，切勿在滩涂上停留观望。</p></div>
+        </details>
+        <details>
+          <summary>是否需要提前预约？</summary>
+          <div class="faq-body"><p>开放点位通常无需预约，但在大潮日与节假日人流集中，建议错峰前往。若参加现场科普活动，请提前登记以便安排讲解。</p></div>
+        </details>
+        <details>
+          <summary>潮汐表的准确度如何？</summary>
+          <div class="faq-body"><p>潮汐表基于调和常数计算，在正常气象条件下偏差较小。遇到强风、气压骤变或风暴潮时，实际潮位会偏离预测值，应以实时预警为准。</p></div>
+        </details>
+        <details>
+          <summary>涇海春潮提供哪些线下体验？</summary>
+          <div class="faq-body"><p>包括潮汐科普讲解、退潮观察、湿地自然导览与摄影分享会。活动随潮汐时间安排，具体场次与集合点会提前公布。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">把下一次与潮水的相遇，安排得更从容</h2>
+          <p>订阅涇海春潮的潮汐提醒，在大潮前一日收到时间与安全提示；也可以直接收藏本页，出行前查看点位与攻略。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="ctaCopy">复制本页链接</button>
+          <a class="btn btn-ghost" href="#top">回到页面顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-labelledby="footer-title">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4 id="footer-title">涇海春潮</h4>
+        <p>围绕春季潮汐建立观察、科普与出行服务体系，让江海交汇处的潮水被更从容地看见。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#overview">品牌概览</a></li>
+          <li><a href="#tide">潮汐时刻</a></li>
+          <li><a href="#spots">观潮点位</a></li>
+          <li><a href="#guide">观潮攻略</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门内容</h4>
+        <ul>
+          <li><a href="#spots">春季摄影点位</a></li>
+          <li><a href="#spots">亲子观潮栈道</a></li>
+          <li><a href="#spots">夜潮与星空</a></li>
+          <li><a href="#culture">春汛与渔港</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务与提示</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">安全须知</a></li>
+          <li><a href="#tide">潮汐参考表</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 涇海春潮 · 春潮文化服务中心</span>
+      <span>观潮安全提示：请以现场警示与当日潮汐表为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- Mobile nav ---- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---- Toast ---- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- Spot filter + search ---- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.spot-card'));
+  var searchInput = document.getElementById('spotSearch');
+  var clearBtn = document.getElementById('spotClear');
+  var filterNote = document.getElementById('filterNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchQuery = !q || name.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterNote.textContent = '当前显示 ' + visible + ' 个点位';
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* ---- Like / Save / Copy ---- */
+  document.addEventListener('click', function(e){
+    var target = e.target.closest('.like-btn, .save-btn, .copy-btn');
+    if(!target) return;
+
+    if(target.classList.contains('like-btn')){
+      var countEl = target.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(target.classList.contains('liked')){
+        target.classList.remove('liked');
+        countEl.textContent = n - 1;
+        target.firstChild.nodeValue = '♡ ';
+      }else{
+        target.classList.add('liked');
+        countEl.textContent = n + 1;
+        target.firstChild.nodeValue = '♥ ';
+        showToast('已为这个观潮点位点赞');
+      }
+    }
+
+    if(target.classList.contains('save-btn')){
+      var saved = target.classList.toggle('saved');
+      target.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      target.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，稍后可在此页查看' : '已取消收藏');
+    }
+
+    if(target.classList.contains('copy-btn')){
+      var link = window.location.href.split('#')[0] + '#spots';
+      var done = function(){
+        target.classList.add('copied');
+        target.textContent = '✓ 已复制';
+        showToast('点位链接已复制到剪贴板');
+        setTimeout(function(){
+          target.classList.remove('copied');
+          target.textContent = '⧉ 复制链接';
+        }, 1800);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = link; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* ---- CTA copy ---- */
+  var ctaCopy = document.getElementById('ctaCopy');
+  ctaCopy.addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本页链接已复制，欢迎分享给同行者'); })
+        .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---- Back to top ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---- Active nav highlight ---- */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            var match = a.getAttribute('href') === '#' + en.target.id;
+            a.classList.toggle('active', match);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "涇海春潮",
+      "description": "涇海春潮是围绕春季潮汐景观形成的观潮文化品牌，提供潮汐时刻、观潮点位、安全攻略与潮汐科普内容。",
+      "slogan": "在江海交汇处读懂一场春天的潮水",
+      "url": "https://example.com/jinghaichunchao"
+    },
+    {
+      "@type": "WebSite",
+      "name": "涇海春潮",
+      "url": "https://example.com/jinghaichunchao",
+      "inLanguage": "zh-CN",
+      "description": "涇海春潮品牌官方网站，提供春季观潮潮汐时刻、八处观潮点位与完整观潮攻略。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "涇海春潮最适合观潮的月份是哪几个月？",
+          "acceptedAnswer": {"@type": "Answer", "text": "春季的 3 月至 5 月是观潮体验较好的时段，气温适中、能见度较高，具体以当日潮汐表的涨潮时刻为准。"}
+        },
+        {
+          "@type": "Question",
+          "name": "大潮日一定比小潮日更好看吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "多数情况下大潮日水位变化幅度大、浪线密集，但若当日风力过大，需将潮位与风力一起判断。"}
+        },
+        {
+          "@type": "Question",
+          "name": "带孩子观潮，哪个点位更合适？",
+          "acceptedAnswer": {"@type": "Answer", "text": "优先选择有护栏、坡度平缓的硬质步道，例如春潮亲子滩涂栈道与芦荡潮沟栈桥，并全程牵好孩子。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
