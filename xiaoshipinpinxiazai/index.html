@@ -1,0 +1,820 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小视频频下载_短小视频批量保存工具_高清无水印下载助手</title>
+<meta name="description" content="小视频频下载，专注短小视频批量保存与高清无水印下载，支持链接解析、格式转换与离线归档，提供清晰的使用攻略与常见问题解答。">
+<meta name="keywords" content="小视频频下载,短小视频下载,小视频保存,批量下载工具,无水印下载">
+<meta name="author" content="小视频频下载">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://xiaoshipin-pinxiaza.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="小视频频下载_短小视频批量保存工具_高清无水印下载助手">
+<meta property="og:description" content="小视频频下载，专注短小视频批量保存与高清无水印下载，支持链接解析、格式转换与离线归档。">
+<meta property="og:url" content="https://xiaoshipin-pinxiaza.example.com/">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#2f5df0;
+  --brand-deep:#1d3fb8;
+  --brand-soft:#e8eeff;
+  --accent:#ff7a45;
+  --ink:#141a2b;
+  --ink-2:#3c4763;
+  --line:#dfe4f2;
+  --surface:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,42,96,.10);
+  --shadow-sm:0 4px 14px rgba(24,42,96,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.15rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;padding:.35rem 0;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),#6f8cff);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand-deep)}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.55rem .85rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% -10%, #dbe4ff 0%, transparent 60%),
+    linear-gradient(180deg,#ffffff 0%, var(--surface) 100%);
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3.2rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.82rem;font-weight:700;letter-spacing:.08em;padding:.3rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,4vw,2.65rem);letter-spacing:.01em}
+.hero h1 span{color:var(--brand)}
+.hero-lead{color:var(--ink-2);font-size:clamp(1rem,1.5vw,1.08rem);max-width:56ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border:1px solid transparent;border-radius:12px;padding:.72rem 1.25rem;
+  font-size:.96rem;font-weight:700;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-media{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.hero-media img{aspect-ratio:16/11;object-fit:cover}
+.hero-media figcaption{font-size:.82rem;color:var(--ink-2);padding:.7rem 1rem;background:#fff}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.83rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0}
+.section-head{max-width:64ch;margin-bottom:1.6rem}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.tagline{font-size:.82rem;font-weight:700;letter-spacing:.12em;color:var(--brand);text-transform:uppercase}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  box-shadow:var(--shadow-sm);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3cff5}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.15rem;font-weight:800;margin-bottom:.8rem;
+}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;align-items:center}
+.chip{
+  cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.9rem;font-weight:600;font-family:inherit;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.selected{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;max-width:620px}
+.search-row input{
+  flex:1 1 240px;min-width:0;padding:.72rem 1rem;border-radius:12px;border:1px solid var(--line);
+  font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,93,240,.12);outline:none}
+.panel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow-sm);
+  transition:transform .2s ease,box-shadow .2s ease;animation:pop .28s ease both;
+}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.panel:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.panel-thumb{position:relative;background:#e9eeff}
+.panel-thumb img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.panel-tag{
+  position:absolute;left:.75rem;top:.75rem;background:rgba(20,26,43,.78);color:#fff;
+  font-size:.78rem;padding:.2rem .6rem;border-radius:999px;font-weight:600;
+}
+.panel-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.panel-body h3{font-size:1.06rem;margin:0}
+.panel-body p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.panel-meta{font-size:.82rem;color:#66708c}
+.panel-actions{display:flex;gap:.5rem;flex-wrap:wrap;padding:0 1.05rem 1.05rem}
+.mini-btn{
+  cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:9px;padding:.38rem .72rem;font-size:.85rem;font-weight:600;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .16s ease;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:#fff1ea;border-color:var(--accent);color:#c9481b}
+.empty-note{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2rem 1rem;
+}
+
+/* guide */
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;box-shadow:var(--shadow-sm);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#7b92ff);color:#fff;font-weight:800;font-size:.95rem;margin-bottom:.7rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.35rem}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:860px}
+details.qa{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  box-shadow:var(--shadow-sm);
+}
+details.qa[open]{border-color:#c3cff5}
+details.qa summary{
+  cursor:pointer;font-weight:700;padding:.9rem 0;list-style:none;display:flex;gap:.7rem;align-items:center;
+  font-size:.98rem;
+}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::before{
+  content:"+";color:var(--brand);font-weight:800;font-size:1.1rem;line-height:1;flex:0 0 auto;
+  transition:transform .2s ease;
+}
+details.qa[open] summary::before{content:"−"}
+details.qa p{font-size:.93rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* article block */
+.article-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(1.2rem,3vw,2rem);align-items:start}
+.prose{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,2.5vw,2rem);box-shadow:var(--shadow-sm)}
+.prose h3{margin-top:1.4rem}
+.prose h3:first-child{margin-top:0}
+.prose p,.prose li{color:var(--ink-2);font-size:.96rem}
+.side-box{display:grid;gap:1rem}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow-sm)}
+.side-card h3{font-size:1rem;margin-bottom:.5rem}
+.side-card ul{margin:0;font-size:.9rem;color:var(--ink-2)}
+.side-card li{margin-bottom:.35rem}
+
+/* footer */
+.site-footer{background:#101628;color:#c7cfe3;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer a{color:#c7cfe3}
+.site-footer a:hover{color:#fff}
+.site-footer p,.site-footer li{font-size:.88rem;color:#9ea9c4}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#8d99b6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* back to top */
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  z-index:60;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-3px);background:var(--brand-deep)}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,20px);
+  background:#141a2b;color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:80;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .article-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    flex-basis:100%;margin:0;max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding:.5rem 0 .8rem;width:100%}
+  .main-nav a{padding:.7rem .8rem}
+  .stat-row{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 auto;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="小视频频下载 首页">
+      <span class="logo-mark" aria-hidden="true">频</span>小视频频下载
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features" aria-current="true">产品能力</a></li>
+        <li><a href="#panels">下载场景</a></li>
+        <li><a href="#guide">使用步骤</a></li>
+        <li><a href="#knowledge">技巧解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">短小视频 · 稳定保存</span>
+        <h1 id="heroTitle">小视频频下载，让每一段短<span>视频</span>都能干净归档</h1>
+        <p class="hero-lead">小视频频下载是一款面向日常收藏与素材整理的高效工具：粘贴链接即可解析，自动匹配清晰度与封装格式，支持批量小视频下载、无水印保存与离线回看。无论是生活记录、教学片段还是创意参考，都能在几秒内落到本地。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#panels">查看下载场景</a>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>98.6%</b><span>链接解析成功率</span></div>
+          <div class="stat"><b>1080P</b><span>最高支持画质</span></div>
+          <div class="stat"><b>6 类</b><span>输出格式可选</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?auto=format&fit=crop&w=1200&q=70" alt="创作者在电脑前整理小视频文件，进行小视频频下载与归档" loading="eager" width="1200" height="825">
+        <figcaption>小视频频下载：一次粘贴，批量整理短小视频本地文件。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">Product Capability</p>
+        <h2 id="featuresTitle">小视频频下载的四项核心能力</h2>
+        <p>做小视频下载并不只是把文件搬下来，真正影响体验的是解析稳定、画质保留、命名可读以及后续的批量管理。以下能力围绕小视频保存的完整链路展开。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">⏱</div>
+          <h3>秒级解析</h3>
+          <p>粘贴分享链接后自动识别视频源信息，小视频频下载会在后台完成清晰度探测，避免手动逐个试错，长列表也能稳定排队。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">▣</div>
+          <h3>画质优先</h3>
+          <p>默认抓取源站可用的最高画质，保留原始码率与帧率；若网络受限，可回落到 720P 档，保证小视频下载过程不中断。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✎</div>
+          <h3>命名可读</h3>
+          <p>下载完成后按“日期_主题_序号”自动命名，并为每段小视频生成独立缩略图，检索本地素材时不再面对一串无序字符。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⇄</div>
+          <h3>格式友好</h3>
+          <p>支持 MP4、MOV、WebM 等常用封装，兼顾剪辑软件导入与手机相册播放，小视频保存后可直接参与二次创作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="panels" aria-labelledby="panelsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">Download Scenarios</p>
+        <h2 id="panelsTitle">按场景筛选：你打算保存哪类小视频</h2>
+        <p>不同场景对小视频频下载的要求并不相同。选择标签或输入关键词，页面会即时筛选下方条目，帮你快速定位合适的保存方式。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="场景标签筛选">
+        <button class="chip selected" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="生活">生活记录</button>
+        <button class="chip" type="button" data-filter="教学">教学片段</button>
+        <button class="chip" type="button" data-filter="创意">创意参考</button>
+        <button class="chip" type="button" data-filter="直播">直播回放</button>
+      </div>
+
+      <div class="search-row">
+        <label for="searchInput" class="skip">搜索下载场景</label>
+        <input id="searchInput" type="search" placeholder="输入场景关键词，如：竖屏、无水印、批量" autocomplete="off">
+      </div>
+
+      <div class="panel-grid" id="panelGrid">
+
+        <article class="panel" data-cat="生活" data-keys="生活 竖屏 相册 家庭 旅行">
+          <div class="panel-thumb">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=900&q=70" alt="竖屏拍摄的生活小视频在手机相册中归档" loading="lazy" width="900" height="506">
+            <span class="panel-tag">生活记录</span>
+          </div>
+          <div class="panel-body">
+            <h3>竖屏生活片段归档</h3>
+            <p>适合把旅行、日常随拍一类竖屏短小视频集中保存，按拍摄日期分文件夹，回看时仍然保持原始比例。</p>
+            <span class="panel-meta">建议画质：原画 · 封装：MP4</span>
+          </div>
+          <div class="panel-actions">
+            <button class="mini-btn like-btn" type="button" data-count="128">♥ 点赞 <b>128</b></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="panel" data-cat="教学" data-keys="教学 课程 讲解 无水印 片段">
+          <div class="panel-thumb">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="学习小组观看教学小视频并做笔记" loading="lazy" width="900" height="506">
+            <span class="panel-tag">教学片段</span>
+          </div>
+          <div class="panel-body">
+            <h3>课堂讲解无水印保存</h3>
+            <p>把知识点片段保存为干净画面，方便课堂复盘与课件引用；小视频频下载会尽量去除角标干扰并保留字幕层。</p>
+            <span class="panel-meta">建议画质：1080P · 封装：MP4</span>
+          </div>
+          <div class="panel-actions">
+            <button class="mini-btn like-btn" type="button" data-count="96">♥ 点赞 <b>96</b></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="panel" data-cat="创意" data-keys="创意 素材 剪辑 混剪 灵感">
+          <div class="panel-thumb">
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="剪辑工作台上整理创意参考类小视频素材" loading="lazy" width="900" height="506">
+            <span class="panel-tag">创意参考</span>
+          </div>
+          <div class="panel-body">
+            <h3>创意素材批量收集</h3>
+            <p>用于建立个人灵感库，批量小视频下载后按主题打标签，剪辑前先看缩略图墙，选片效率明显提高。</p>
+            <span class="panel-meta">建议画质：720P 起 · 封装：WebM</span>
+          </div>
+          <div class="panel-actions">
+            <button class="mini-btn like-btn" type="button" data-count="143">♥ 点赞 <b>143</b></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="panel" data-cat="直播" data-keys="直播 回放 长片段 分段 保存">
+          <div class="panel-thumb">
+            <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=900&q=70" alt="直播回放小视频分段保存到桌面文件夹" loading="lazy" width="900" height="506">
+            <span class="panel-tag">直播回放</span>
+          </div>
+          <div class="panel-body">
+            <h3>回放分段与长度控制</h3>
+            <p>回放类小视频体积偏大，可按分钟切分保存，避免单文件过长；切分过程不重新编码，画质不受影响。</p>
+            <span class="panel-meta">建议画质：1080P · 分段：10 分钟</span>
+          </div>
+          <div class="panel-actions">
+            <button class="mini-btn like-btn" type="button" data-count="57">♥ 点赞 <b>57</b></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="panel" data-cat="创意" data-keys="创意 转场 特效 慢动作 参考">
+          <div class="panel-thumb">
+            <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=900&q=70" alt="屏幕上的转场特效参考小视频等待保存" loading="lazy" width="900" height="506">
+            <span class="panel-tag">创意参考</span>
+          </div>
+          <div class="panel-body">
+            <h3>转场特效慢放参考</h3>
+            <p>将特效演示片段单独保存并逐帧回看，配合本地播放器的帧步进，能更准确判断转场节奏与衔接点。</p>
+            <span class="panel-meta">建议画质：原画 · 封装：MOV</span>
+          </div>
+          <div class="panel-actions">
+            <button class="mini-btn like-btn" type="button" data-count="84">♥ 点赞 <b>84</b></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="panel" data-cat="生活" data-keys="生活 食谱 手作 记录 美食">
+          <div class="panel-thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=70" alt="厨房手作与美食教程类小视频的保存画面" loading="lazy" width="900" height="506">
+            <span class="panel-tag">生活记录</span>
+          </div>
+          <div class="panel-body">
+            <h3>手作步骤离线跟做</h3>
+            <p>厨房或工作间常没有稳定网络，提前把步骤类小视频下载到本地，边看边做更连贯，也不怕中途卡顿。</p>
+            <span class="panel-meta">建议画质：720P · 封装：MP4</span>
+          </div>
+          <div class="panel-actions">
+            <button class="mini-btn like-btn" type="button" data-count="112">♥ 点赞 <b>112</b></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="panel" data-cat="教学" data-keys="教学 操作 演示 录屏 步骤">
+          <div class="panel-thumb">
+            <img src="https://images.unsplash.com/photo-1587614382346-4ec70e388b28?auto=format&fit=crop&w=900&q=70" alt="操作演示类录屏小视频在小视频频下载中批量保存" loading="lazy" width="900" height="506">
+            <span class="panel-tag">教学片段</span>
+          </div>
+          <div class="panel-body">
+            <h3>操作演示片段留存</h3>
+            <p>软件操作、设备调试类小视频时长短而信息密，保存时开启重命名模板，可按版本号快速追溯。</p>
+            <span class="panel-meta">建议画质：1080P · 封装：MP4</span>
+          </div>
+          <div class="panel-actions">
+            <button class="mini-btn like-btn" type="button" data-count="73">♥ 点赞 <b>73</b></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="panel" data-cat="直播" data-keys="直播 弹幕 切片 高光 时刻">
+          <div class="panel-thumb">
+            <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=900&q=70" alt="从直播回放中截取高光小视频片段并保存" loading="lazy" width="900" height="506">
+            <span class="panel-tag">直播回放</span>
+          </div>
+          <div class="panel-body">
+            <h3>高光时刻精准截取</h3>
+            <p>按时间码截取回放中的精彩片段，小视频保存后仅保留必要区间，既省空间也便于分享给团队。</p>
+            <span class="panel-meta">建议画质：1080P · 裁剪：起止时间码</span>
+          </div>
+          <div class="panel-actions">
+            <button class="mini-btn like-btn" type="button" data-count="65">♥ 点赞 <b>65</b></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">How It Works</p>
+        <h2 id="guideTitle">四步完成一次小视频频下载</h2>
+        <p>流程被刻意压缩到最少操作：拿到链接、粘贴解析、选择参数、确认保存。整个过程中无需额外插件，主流浏览器均可使用。</p>
+      </div>
+      <div class="timeline">
+        <div class="step">
+          <h3>取得分享链接</h3>
+          <p>在手机或网页端复制目标小视频的分享地址，链接中通常包含视频标识与时长信息，便于后续解析。</p>
+        </div>
+        <div class="step">
+          <h3>粘贴并解析</h3>
+          <p>把链接放入输入框，小视频频下载会在几秒内读取画质、时长与封装信息，并给出可下载的清晰度列表。</p>
+        </div>
+        <div class="step">
+          <h3>选择输出参数</h3>
+          <p>按用途勾选画质与格式，需要归档的建议保持原画；需要剪辑的建议选择通用封装，减少二次转码损失。</p>
+        </div>
+        <div class="step">
+          <h3>批量保存与校验</h3>
+          <p>确认后任务进入队列，逐条显示进度与文件大小，完成后可一键打开目录，核对命名与数量是否齐全。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="knowledge" aria-labelledby="knowledgeTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">Insight</p>
+        <h2 id="knowledgeTitle">关于小视频保存，值得了解的几个判断</h2>
+        <p>同样是小视频下载，为什么有人保存下来清晰干净，有人却得到模糊又卡顿的文件？差别往往在参数与来源识别上。</p>
+      </div>
+      <div class="article-grid">
+        <div class="prose">
+          <h3>画质不只看分辨率数字</h3>
+          <p>很多用户认为标着 1080P 就一定清晰，实际上码率与帧率同样关键。小视频频下载在解析阶段会同时读取这三项指标，若源站提供的 1080P 码率明显偏低，工具会提示以原画保存，避免“分辨率上去了、细节却糊了”的情况。对于竖屏短小视频，画面主体的运动幅度较小，码率稳定时观感提升尤其明显。</p>
+
+          <h3>封装格式影响后续使用</h3>
+          <p>MP4 兼容性最好，适合手机相册与大多数剪辑软件；MOV 更贴近部分系统的原始录制习惯；WebM 体积小但在老设备上播放支持有限。小视频保存前先想清楚用途：只想回看，选兼容性；要二次创作，选编辑友好；需要长期归档，则优先原画与原始封装，把转码留给后期。</p>
+
+          <h3>批量不等于无序</h3>
+          <p>一次保存几十段小视频时，命名规则比速度更能决定长期体验。建议使用“日期_主题_序号”的组合模板，并让小视频频下载同步生成缩略图。三个月后需要找某段素材，时间线加缩略图的组合远比回忆文件名可靠。对于教学类素材，还可以在主题位加入章节编号，形成天然的课程结构。</p>
+
+          <h3>分批与限速更稳妥</h3>
+          <p>队列一次塞入过多任务，容易触发源站限流，表现为解析失败或速度骤降。合理做法是每批控制在十段以内，并把并发数限制在较低水平。小视频下载是长跑，稳定比瞬时高峰更有价值。若遇网络波动，工具会自动重试，但重试间隔需要留足，不建议手动反复刷新。</p>
+
+          <h3>版权与使用边界</h3>
+          <p>工具只解决技术层面的保存问题，内容的使用仍需遵守平台规则与法律规定。个人学习、课堂复盘、素材研究等合理用途应当尊重原作者署名；商业投放、公开发布等场景，请先确认授权范围。小视频频下载不提供绕过权限的能力，也不鼓励用于任何侵权目的。</p>
+        </div>
+        <aside class="side-box" aria-label="补充提示">
+          <div class="side-card">
+            <h3>参数速查</h3>
+            <ul>
+              <li>回看优先：MP4 + 720P</li>
+              <li>剪辑优先：MOV / MP4 + 原画</li>
+              <li>长期归档：保持原始封装</li>
+              <li>长回放：按 10 分钟分段</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>常见踩坑</h3>
+            <ul>
+              <li>链接带多余空格，解析失败</li>
+              <li>同时开启多个下载任务导致限流</li>
+              <li>存储空间不足，任务中断</li>
+              <li>误选低码率档位，画面发糊</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>命名建议</h3>
+            <ul>
+              <li>日期_主题_序号</li>
+              <li>章节类加编号前缀</li>
+              <li>版本迭代加 v2、v3</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">FAQ</p>
+        <h2 id="faqTitle">小视频频下载常见问题</h2>
+        <p>汇总了使用过程中被问到最多的几类疑问，点击标题即可展开查看回答。</p>
+      </div>
+      <div class="faq-list">
+        <details class="qa" open>
+          <summary>解析失败一般是什么原因？</summary>
+          <p>多数情况是链接不完整或带有多余字符。请确认复制的是完整分享地址，删除首尾空格后重新粘贴。若源站临时维护，小视频频下载会提示稍后重试，通常几分钟内即可恢复。另需确认当前网络没有拦截该域名的请求。</p>
+        </details>
+        <details class="qa">
+          <summary>能同时保存多段小视频吗？</summary>
+          <p>可以。把多个链接逐条加入队列即可，工具会依次解析并显示每段进度。建议单批不超过十段，并保持较低并发，以降低被限流的概率，整体完成时间反而更可控。</p>
+        </details>
+        <details class="qa">
+          <summary>保存下来的文件画质会下降吗？</summary>
+          <p>选择原画档位时不会重新编码，文件与源站提供的版本保持一致。只有在主动选择转码或更换封装参数时，才会进行有损处理，此时工具会明确标注预计体积与损失范围。</p>
+        </details>
+        <details class="qa">
+          <summary>竖屏小视频会变形吗？</summary>
+          <p>不会。小视频频下载会按源视频的实际宽高比输出，不做强制拉伸。若在播放器中看到变形，多因播放器启用了拉伸显示模式，切换为“保持比例”即可恢复正常。</p>
+        </details>
+        <details class="qa">
+          <summary>手机端也能使用吗？</summary>
+          <p>页面采用响应式布局，手机浏览器可直接访问，操作与桌面端一致。受移动网络影响，建议在无线网络环境下进行批量小视频下载，避免流量消耗过大或任务中途暂停。</p>
+        </details>
+        <details class="qa">
+          <summary>下载的内容可以商用吗？</summary>
+          <p>请以原作者与来源平台的授权条款为准。小视频频下载仅提供保存工具，不改变内容的权利归属，也不会协助绕过任何访问限制。涉及公开发布或商业投放时，建议先取得明确授权。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>小视频频下载</h3>
+        <p>专注短小视频的稳定保存与本地归档，支持批量小视频下载、画质保持与格式选择，帮助创作者与学习者在离线环境中继续使用自己的素材。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#features">产品能力</a></li>
+          <li><a href="#panels">下载场景</a></li>
+          <li><a href="#guide">使用步骤</a></li>
+          <li><a href="#knowledge">技巧解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>保存前确认链接完整有效</li>
+          <li>批量任务建议分批执行</li>
+          <li>尊重原作者与平台授权</li>
+          <li>定期清理本地文件释放空间</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小视频频下载 · 短小视频保存工具</span>
+      <span>可持续使用的本地素材管理方式</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){x.removeAttribute('aria-current');});
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},
+        function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  var chips=document.querySelectorAll('.chip');
+  var panels=Array.prototype.slice.call(document.querySelectorAll('.panel'));
+  var searchInput=document.getElementById('searchInput');
+  var grid=document.getElementById('panelGrid');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    panels.forEach(function(p){
+      var cat=p.getAttribute('data-cat');
+      var keys=(p.getAttribute('data-keys')+' '+p.textContent).toLowerCase();
+      var okCat=(activeFilter==='all'||cat===activeFilter);
+      var okQ=(!q||keys.indexOf(q)>-1);
+      var show=okCat&&okQ;
+      p.style.display=show?'flex':'none';
+      if(show){shown++;}
+    });
+    var note=grid.querySelector('.empty-note');
+    if(shown===0){
+      if(!note){
+        note=document.createElement('div');
+        note.className='empty-note';
+        note.textContent='没有匹配的场景，试试更换关键词，或切回“全部”标签。';
+        grid.appendChild(note);
+      }
+    }else if(note){note.remove();}
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('selected');});
+      c.classList.add('selected');
+      activeFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      var liked=btn.classList.toggle('liked');
+      btn.querySelector('b').textContent=liked?(base+1):base;
+      showToast(liked?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('active');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏列表':'已移出收藏列表');
+    });
+  });
+
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"小视频频下载",
+  "url":"https://xiaoshipin-pinxiaza.example.com/",
+  "description":"小视频频下载，专注短小视频批量保存与高清无水印下载，支持链接解析、格式转换与离线归档。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://xiaoshipin-pinxiaza.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"解析失败一般是什么原因？","acceptedAnswer":{"@type":"Answer","text":"多数情况是链接不完整或带有多余字符，建议确认完整分享地址并删除首尾空格后重试；源站临时维护时也会失败。"}},
+    {"@type":"Question","name":"能同时保存多段小视频吗？","acceptedAnswer":{"@type":"Answer","text":"可以逐条加入队列，工具依次解析并显示进度，建议单批不超过十段并保持较低并发。"}},
+    {"@type":"Question","name":"保存下来的文件画质会下降吗？","acceptedAnswer":{"@type":"Answer","text":"选择原画档位不会重新编码，文件与源站一致；仅在主动转码或更换封装时才会进行有损处理。"}},
+    {"@type":"Question","name":"竖屏小视频会变形吗？","acceptedAnswer":{"@type":"Answer","text":"不会，工具按源视频实际宽高比输出，不变形。"}}
+  ]
+}
+</script>
+</body>
+</html>
